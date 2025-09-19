@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Minha primeira página html</title>
+        <link rel="stylesheet" href="styles.css">
+        <style>
+            body{
+                color: brown;
+            }
+        </style>
+        <script>
+            console.log("sou um javascript")
+        </script>
+    </head>
+
+    <body>
+        <h1>OLá, mundo!</h1>
+        <p>Bem-vindo a minha página web.</p>
+    </body>
+</html> 
