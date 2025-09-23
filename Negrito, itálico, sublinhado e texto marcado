@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Título da Minha Página</title>
+</head>
+
+<body>
+    <p>Este é um texto normal. <b>Este é um texto em negrito.</b></p>
+    <p>Este é um texto normal. <strong>Este é um texto em negrito.</strong></p>
+    <p>Este é um texto normal. <strong>Este é um texto em negrito.</strong></p>
+    <p>Este é um texto normal. <i>Este é um texto em itálico.</i></p>
+    <p>Este é um texto normal. <em>Este é um texto em enfatizado.</em></p>
+    <p>Este é um texto normal. <u>Este é um texto em sublinhado.</u></p>
+    <p>Este é um texto normal. <mark>Este é um texto em negrito.</mark></p>
+
+</body>
+</html>
+
+------------------------------------------------------------------------------------------------
+
+# **Exercícios da Aula: Elementos HTML – Negrito, Itálico, Sublinhado e Texto Marcado**
+
+# **Exercício 1: Texto em Negrito**
+
+Receba o seguinte parágrafo de “O Senhor dos Anéis” e aplique a tag `<b>` e `<strong>` em palavras ou frases específicas. Lembre-se de que `<strong>` é usado para indicar texto de forte importância.
+
+```
+Um Anel para a todos governar, Um Anel para encontrá-los, Um Anel para a todos trazer e na escuridão aprisioná-los.
+```
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Um <b>Anel</b> para a todos governar, Um <b>Anel</b> para encontrá-los, Um <b>Anel</b> para a todos trazer e na <strong>escuridão aprisioná-los.</strong>
+</p>
+</body>
+</html>
+```
+
+---------------------------------------------------------------------------------------------------
+
+
+# **Exercício 2: Texto em Itálico**
+
+Receba o seguinte parágrafo de “Harry Potter e a Pedra Filosofal” e aplique a tag `<i>` e `<em>` em palavras ou frases específicas. Lembre-se de que `<em>` é usado para enfatizar o texto.
+
+```
+Não vale a pena mergulhar nos sonhos e esquecer de viver.
+```
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Não vale a pena mergulhar nos <i>sonhos</i> e esquecer de <em>viver.</em></p>
+</body>
+</html>
+```
+
+---------------------------------------------------------------------------------------------------
+
+
+# **Exercício 3: Texto Sublinhado**
+
+Receba o seguinte parágrafo de “As Crônicas de Nárnia” e aplique a tag `<u>` em palavras ou frases específicas. Lembre-se de que sublinhado em HTML é geralmente desencorajado pois pode ser confundido com um link.
+
+```
+Algumas vezes é preciso decidir entre uma coisa a que se está acostumado e outra que gostaríamos de conhecer.
+```
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Algumas vezes é preciso decidir entre <u>uma coisa</u> a que se está acostumado e outra que <u>gostaríamos de conhecer.</u>
+</p>
+</body>
+</html>
+```
+
+---------------------------------------------------------------------------------------------------
+
+
+# **Exercício 4: Texto Marcado**
+
+Receba o seguinte parágrafo de “Percy Jackson & Os Olimpianos” e aplique a tag `<mark>` em palavras ou frases específicas. Lembre-se de que `<mark>` é usado para destacar partes do texto que são de particular importância ou relevância.
+
+```
+Ser um meio-sangue é perigoso. É assustador. Na maioria das vezes, acaba com a gente de um jeito penoso e detestável.
+```
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Ser um <mark>meio-sangue</mark> é perigoso. É assustador. Na maioria das vezes, acaba com a gente de um jeito penoso e detestável.</p>
+</body>
+</html>
+```
+
+---------------------------------------------------------------------------------------------------
+
+
+# **Exercício 5: Revisão e Combinação de Estilos**
+
+Receba o seguinte parágrafo de “Duna” e aplique as tags `<b>`, `<strong>`, `<i>`, `<em>`, `<u>` e `<mark>` de maneira apropriada para adicionar ênfase e estilo ao seu texto.
+
+Eu devo não ter medo. O medo é a mente assassina.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Eu <strong>devo não ter medo.</strong> <i>O <mark>medo</mark> é a mente assassina.</i></p>
+</body>
+</html>
+
+-------------------------------------------------------------------------------------------------
