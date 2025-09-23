@@ -1,0 +1,125 @@
+# **Exercício 1: Criação de Títulos**
+
+Crie uma estrutura de títulos para um artigo de blog. O artigo deve ter:
+
+- Um título principal utilizando a tag `<h1>`
+- Pelo menos dois subtítulos utilizando a tag `<h2>`
+- Pelo menos três sub-subtítulos utilizando a tag `<h3>`
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Esportes Eletronicos</h1>
+    <h2>Pain vs Lound</h2>
+    <h2>Arma 3 e suas DLCs</h2>
+    <h3>Como ganhar cupons grátis?</h3>
+    <h3>como o mercado de jogos funciona hoje em dia?</h3>
+    <h3>como conseguir diminuir os riscos de golpes</h3>
+    
+</body>
+</html>
+
+-------------------------------------------------------------------------------------------------------------------------
+
+# **Exercício 2: Escrita de Parágrafos**
+
+Escreva três parágrafos sobre um tópico de sua escolha. Use a tag `<p>` para formatar os parágrafos.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <p>No cenário militar atual, os conflitos ao redor do mundo só se mantêm operantes graças à logística. Ela é o coração das operações: fornece munição para os armamentos, combustível para os veículos, alimentação para as tropas e tecnologia para manter os sistemas em funcionamento. Sem logística, qualquer exército ficaria rapidamente paralisado.</p>
+    <p>Em qualquer guerra moderna, não são apenas os soldados e as armas que decidem o resultado, mas sim a logística por trás deles. Ela garante desde o transporte de suprimentos e munições até o fornecimento de combustível e tecnologia. Sem esse apoio constante, mesmo os maiores exércitos do mundo perdem sua capacidade de atuação.</p>
+    <p>Por trás de cada operação militar existe uma engrenagem silenciosa chamada logística. É ela que mantém tropas alimentadas, veículos abastecidos e armamentos prontos para o uso. Em tempos de guerra ou paz, entender o poder da logística é entender como um exército consegue permanecer ativo e eficiente.</p>
+    
+</body>
+</html>
+
+-------------------------------------------------------------------------------------------------------------------------
+
+# **Exercício 3: Quebras de Linha**
+
+Receba o seguinte parágrafo de texto e insira quebras de linha em pontos lógicos para melhorar a legibilidade. Use a tag `<br>` para inserir as quebras de linha.
+A última vez que vi Mary, ela estava de pé na plataforma da estação de trem, segurando uma xícara de café e acenando para mim através da janela do trem. Eu estava no caminho para a universidade e estava ansioso, mas também triste por estar deixando minha cidade natal. Mary sempre foi uma amiga solidária e eu sabia que sentiria falta dela.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>A última vez que vi Mary, ela estava de pé na plataforma da estação de trem, segurando uma xícara de café e acenando para mim através da janela do trem. 
+        <br>Eu estava no caminho para a universidade e estava ansioso, mas também triste por estar deixando minha cidade natal. 
+        <br>Mary sempre foi uma amiga solidária e eu sabia que sentiria falta dela.</p>
+</body>
+</html>
+
+-------------------------------------------------------------------------------------------------------------------------
+
+# **Exercício 4: Revisão**
+
+Crie uma página web simples que use títulos, parágrafos e quebras de linha. A página deve conter:
+
+- Um título principal utilizando a tag `<h1>`
+- Pelo menos dois subtítulos utilizando a tag `<h2>`
+- Pelo menos três parágrafos de texto, cada um utilizando a tag `<p>`
+- Pelo menos uma quebra de linha utilizando a tag `<br>`
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1></h1>
+
+    <h2></h2>
+    <h2></h2>
+
+    <p>Os esportes eletrônicos evoluíram de competições amadoras para um dos maiores fenômenos do entretenimento global. <br>Hoje os eSports movimentam bilhões de dólares em premiações, patrocínios e transmissões, alcançando audiências que rivalizam com eventos esportivos tradicionais. <br>Ligas oficiais, times profissionais e jogadores dedicados transformaram o cenário competitivo em um ambiente altamente organizado e profissional, com treinos, análises de desempenho e estratégias dignas de esportes de alto rendimento.</p>
+    <p>No Brasil, um dos maiores clássicos do cenário de League of Legends é o embate entre paiN Gaming e LOUD. Essas duas organizações arrastam multidões e disputam partidas históricas no CBLOL, muitas vezes decidindo títulos e vagas internacionais. <br>A rivalidade vai além do servidor: é torcida, memes, campanhas de marketing e muita emoção a cada jogo. <br>Esse confronto simboliza a maturidade e a paixão do público brasileiro pelo LoL Esports.</p>
+    <p>No cenário do Counter-Strike: Global Offensive, a FURIA Esports se consolidou como uma das maiores forças brasileiras. Sua participação nos Majors — torneios mais importantes do CS:GO — representa a esperança do país em voltar ao topo do cenário mundial, assim como fizeram MIBR e Luminosity no passado. <br>A equipe mistura talento jovem com experiência, e cada partida no Major é acompanhada por milhares de fãs torcendo intensamente pela bandeira brasileira.</p>
+
+</body>
+</html>
+
+
+-------------------------------------------------------------------------------------------------------------------------
+
+# **Exercício 5: Formatação de Texto**
+
+Receba o seguinte texto e formate-o usando as tags HTML de títulos, parágrafos e quebras de linha.
+
+O Rei Arthur era um lendário líder britânico que, de acordo com contos medievais e romances, liderou a defesa da Grã-Bretanha contra invasores saxões no final do século V e início do século VI. As histórias do Rei Arthur contêm muitos temas de mitologia celta, e sua história é conhecida principalmente através do folclore e da literatura. Detalhes de sua história foram adaptados e ampliados por escritores desde a Idade Média e a história de Arthur continua a ser um tema popular em literatura e cinema.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Mitologia, Contos e Historias</h1>
+    <h2>Quem foi o Rei Arthur?</h2>
+    <h2>Historias e Adaptações</h2>
+    <p>O Rei Arthur era um lendário líder britânico que, de acordo com contos medievais e romances, liderou a defesa da Grã-Bretanha contra invasores saxões no final do século V e início do século VI. As histórias do Rei Arthur contêm muitos temas de mitologia celta, e sua história é conhecida principalmente através do folclore e da literatura. <br>Detalhes de sua história foram adaptados e ampliados por escritores desde a Idade Média e a história de Arthur continua a ser um tema popular em literatura e cinema.</p>
+</body>
+</html>
+
+-------------------------------------------------------------------------------------------------------------------------
