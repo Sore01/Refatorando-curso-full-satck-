@@ -1,0 +1,185 @@
+# **Exercício 1: Listas Ordenadas**
+
+Crie uma lista ordenada contendo a ordem de um ritual matinal, tais como:
+
+1. Acordar
+2. Escovar os dentes
+3. Tomar café da manhã
+4. Etc…
+
+Lembre-se de usar a tag `<ol>` para a lista geral e a tag `<li>` para cada item da lista.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ol>
+        <li>Acordar</li>
+        <li>Escovar os dentes</li>
+        <li>Tomar café da manhã</li>
+        <li>Etc...</li>
+    </ol>
+</body>
+</html>
+```
+
+----------------------------------------------------------------------------------------------------------------------------
+
+# **Exercício 2: Listas Não Ordenadas**
+
+Crie uma lista não ordenada de ingredientes para fazer um sanduíche de queijo grelhado, como por exemplo:
+
+- Pão
+- Queijo
+- Manteiga
+- Etc…
+
+Lembre-se de usar a tag `<ul>` para a lista geral e a tag `<li>` para cada item da lista.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul>
+        <li>Pão</li>
+        <li>Queijo</li>
+        <li>Manteiga</li>
+        <li>Etc...</li>
+    </ul>
+</body>
+</html>
+
+```
+
+----------------------------------------------------------------------------------------------------------------------------
+
+# **Exercício 3: Listas de Definição**
+
+Crie uma lista de definição contendo termos de astronomia e suas definições, por exemplo:
+
+- Planeta: Um corpo celeste que orbita uma estrela.
+- Galáxia: Um sistema enorme de estrelas, gás e poeira.
+- Etc…
+
+Use a tag `<dl>` para a lista geral, a tag `<dt>` para cada termo e a tag `<dd>` para cada definição.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <dl>
+        <dt>Planeta:
+            <dd>Um corpo celeste que orbita uma estrela.</dd>
+        </dt>
+    </dl>
+    <dl>
+        <dt>Galáxia:
+            <dd>Um sistema enorme de estrelas, gás e poeira.</dd>
+        </dt>
+    </dl>
+    <dl>
+        <dt>Etc...
+            <dd>Etc...</dd>
+        </dt>
+    </dl>
+</body>
+</html>
+```
+
+----------------------------------------------------------------------------------------------------------------------------
+
+# **Exercício 4: Aninhamento de Listas**
+
+Crie uma lista de compras para um piquenique, onde alguns itens têm subitens. Por exemplo, o item “Sanduíches” pode ter os subitens “Queijo”, “Presunto”, “Pão”. Aqui está um exemplo:
+
+- Sanduíches
+    - Queijo
+    - Presunto
+    - Pão
+- Bebidas
+    - Água
+    - Suco
+- Etc…
+
+Neste exemplo, você vai usar tanto a tag `<ul>` quanto a tag `<li>`, mas em níveis diferentes para criar uma lista aninhada.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul>Sanduíches
+        <li>Queijo</li>
+        <li>Presunto</li>
+        <li>Pão</li>
+    </ul>
+    <ul>Bebidas
+        <li>Água</li>
+        <li>Suco</li>
+    </ul>
+    <ul>Etc...</ul>
+
+</body>
+</html>
+```
+
+-------------------------------------------------------------------------------------------------------------------------
+
+# **Exercício 5: Revisão e Combinação**
+
+Crie uma lista ordenada com suas cinco músicas favoritas. Para cada música, faça uma lista aninhada não ordenada de razões pelas quais você gosta dessa música. Por exemplo:
+
+1. “Imagine” – John Lennon
+    - Letra inspiradora
+    - Melodia agradável
+    - Etc…
+2. Próxima música
+    - Motivo 1
+    - Motivo 2
+    - Etc…
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ol>
+        <li>“Imagine” – John Lennon</li>
+        <ul>
+            <li>Letra inspiradora</li>
+            <li>Melodia agradável</li>
+            <li>Etc...</li>
+        </ul>
+        <li>Próxima música</li>
+        <ul>
+            <li>Motivo 1</li>
+            <li>Motivo 2</li>
+            <li>Etc...</li>
+        </ul>
+    </ol>
+</body>
+</html>
+
+-------------------------------------------------------------------------------------------------------------------------
