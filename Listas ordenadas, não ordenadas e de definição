@@ -1,0 +1,77 @@
+**Listas Ordenadas**
+
+As listas ordenadas, também conhecidas como listas numeradas, são usadas quando a ordem dos itens é importante. Elas são criadas usando a tag `<ol>` para a lista geral, e a tag `<li>` para cada item da lista. Aqui está um exemplo de como usar listas ordenadas em HTML:
+
+| 12345 | `<ol>  <li>Primeiro item</li>  <li>Segundo item</li>  <li>Terceiro item</li></ol>` |
+| --- | --- |
+
+As listas ordenadas são úteis em uma variedade de situações, como criar uma lista de instruções passo a passo, uma lista de classificação ou qualquer lista onde a ordem dos itens é significativa.
+
+**Listas Não Ordenadas**
+
+As listas não ordenadas, também conhecidas como listas com marcadores, são usadas quando a ordem dos itens não é importante. Elas são criadas usando a tag `<ul>` para a lista geral, e a tag `<li>` para cada item da lista. Aqui está um exemplo de como usar listas não ordenadas em HTML:
+
+| 12345 | `<ul>  <li>Item</li>  <li>Outro item</li>  <li>Mais um item</li></ul>` |
+| --- | --- |
+
+As listas não ordenadas são comumente usadas para listar itens de forma geral, como uma lista de ingredientes em uma receita, uma lista de recursos em um produto ou uma lista de tarefas.
+
+**Listas de Definição**
+
+As listas de definição são um pouco diferentes. Elas são usadas para listar termos e suas definições correspondentes. Elas são criadas usando a tag `<dl>` para a lista geral, a tag `<dt>` para o termo e a tag `<dd>` para a definição. Aqui está um exemplo de como usar listas de definição em HTML:
+
+| 123456 | `<dl>  <dt>HTML</dt>  <dd>Uma linguagem de marcação usada para estruturar o conteúdo na web.</dd>  <dt>CSS</dt>  <dd>Uma linguagem de estilo usada para descrever a aparência de um documento HTML.</dd></dl>` |
+| --- | --- |
+
+As listas de definição são úteis para criar um glossário de termos, uma lista de perguntas frequentes ou qualquer conteúdo que siga um formato de pergunta-resposta ou termo-definição.
+
+**Aninhamento de Listas**
+
+Uma característica poderosa das listas em HTML é a capacidade de aninhá-las, ou seja, colocar uma lista dentro de outra lista. Isso pode ser útil para criar listas complexas com vários níveis de itens. Aqui está um exemplo de como aninhar listas em HTML:
+
+| 12345678910 | `<ul>  <li>Item 1</li>  <li>Item 2    <ul>      <li>Subitem 2.1</li>      <li>Subitem 2.2</li>    </ul>  </li>  <li>Item 3</li></ul>` |
+| --- | --- |
+
+Neste exemplo, criamos uma lista não ordenada com três itens. O segundo item, por sua vez, contém sua própria lista não ordenada com dois subitens.
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ol>
+        <li>Primeiro item </li>
+        <li>Segundo item </li>
+        <li>Terceiro item </li>
+    </ol>
+    <ul>
+        <li>Item</li>
+        <li>Outro item</li>
+        <li>Mais outro item</li>
+    </ul>
+    <dl>
+        <dt>HTML</dt>
+        <dd>Uma Linguagem de marcação usada 
+            para estruturar o conteúdo na web.</dd>
+    </dl>
+    <dt>CSS</dt>
+        <dd>Uma Linguagem de estilo usada para 
+            descrever a apararencia de um documento HTML.</dd>
+    </dl>
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2
+            <ul>
+                <li>Subitem 2.1</li>
+                <li>Subitem 2.2</li>
+            </ul>
+        </li>
+        <li>Subitem 2.2</li>
+    </ul>
+</body>
+
+</html>
